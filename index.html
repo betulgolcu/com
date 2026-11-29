@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Betül Gölcü | Visual Artist</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #faf9f6;
+  color: #292723;
+  font-family: Georgia, serif;
+}
+header {
+  padding: 65px 20px 30px;
+  text-align: center;
+}
+h1 {
+  font-size: clamp(30px, 6vw, 46px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  margin-bottom: 12px;
+}
+.subtitle {
+  font-size: 15px;
+  letter-spacing: 3px;
+  color: #777;
+}
+.languages {
+  text-align: right;
+  padding: 20px 30px 0;
+}
+button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  color: #444;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 22px;
+  border-bottom: 1px solid #ddd;
+}
+a {
+  color: #292723;
+  text-decoration: none;
+}
+nav a {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+a:hover { color: #999; }
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 25px;
+}
+h2 {
+  font-size: 28px;
+  font-weight: normal;
+}
+p { line-height: 1.9; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.placeholder {
+  min-height: 260px;
+  background: #eeece6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+}
+footer {
+  border-top: 1px solid #ddd;
+  text-align: center;
+  padding: 35px;
+  font-size: 12px;
+  color: #777;
+}
+[data-en] { display: none; }
+body.english [data-tr] { display: none; }
+body.english [data-en] { display: revert; }
+</style>
+</head>
+<body>
+
+<div class="languages">
+<button onclick="setLang('tr')">TR</button> |
+<button onclick="setLang('en')">EN</button>
+</div>
+
+<header>
+<h1>BETÜL GÖLCÜ</h1>
+<div class="subtitle">VISUAL ARTIST & PAINTER</div>
+</header>
+
+<nav>
+<a href="#works">
+<span data-tr>ESERLER</span>
+<span data-en>WORKS</span>
+</a>
+<a href="#about">
+<span data-tr>HAKKIMDA</span>
+<span data-en>ABOUT</span>
+</a>
+<a href="#statement">
+<span data-tr>SANATÇI BİLDİRİSİ</span>
+<span data-en>ARTIST STATEMENT</span>
+</a>
+<a href="#exhibitions">
+<span data-tr>SERGİLER</span>
+<span data-en>EXHIBITIONS</span>
+</a>
+<a href="#contact">
+<span data-tr>İLETİŞİM</span>
+<span data-en>CONTACT</span>
+</a>
+</nav>
+
+<section id="works">
+<h2 data-tr>Seçili Eserler</h2>
+<h2 data-en>Selected Works</h2>
+
+<div class="gallery">
+<div class="placeholder">01</div>
+<div class="placeholder">02</div>
+<div class="placeholder">03</div>
+<div class="placeholder">04</div>
+</div>
+</section>
+
+<section id="about">
+<h2 data-tr>Hakkımda</h2>
+<h2 data-en>About</h2>
+<p data-tr>
+Betül Gölcü, Kocaeli doğumlu bir ressamdır.
+Kocaeli Üniversitesi Güzel Sanatlar Fakültesi
+Resim Bölümü'nde lisans ve Resim alanında
+yüksek lisans eğitimini tamamlamıştır.
+Sanatsal çalışmalarında bellek, nostalji ve
+geçmişin görsel temsilleri üzerine yoğunlaşmaktadır.
+</p>
+<p data-en>
+Betül Gölcü is a visual artist and painter
+born in Kocaeli, Türkiye. She holds a bachelor's
+degree and a master's degree in Painting
+from Kocaeli University. Her artistic practice
+explores memory, nostalgia and visual
+representations of the past.
+</p>
+</section>
+
+<section id="statement">
+<h2 data-tr>Sanatçı Bildirisi</h2>
+<h2 data-en>Artist Statement</h2>
+<p data-tr>
+Çalışmalarımda geçmiş ile bugün arasındaki
+ilişkiyi, belleğin dönüşümünü ve gündelik
+yaşama ait imgelerin taşıdığı duygusal
+izleri araştırıyorum.
+</p>
+<p data-en>
+My practice explores the relationship between
+past and present, the transformation of memory,
+and the emotional traces embedded in images
+of everyday life.
+</p>
+</section>
+
+<section id="exhibitions">
+<h2 data-tr>Sergiler</h2>
+<h2 data-en>Exhibitions</h2>
+<p>2026 — Cumhuriyet Sergisi</p>
+<p>103 Sanatçı 103 Eser</p>
+<p>2021 — Ponart Resim Yarışması</p>
+</section>
+
+<section id="contact">
+<h2 data-tr>İletişim</h2>
+<h2 data-en>Contact</h2>
+<p>Kocaeli, Türkiye</p>
+<a href="https://www.instagram.com/betarties/"
+target="_blank" rel="noopener">Instagram — @betarties ↗</a>
+</section>
+
+<footer>
+© 2026 Betül Gölcü. All rights reserved.
+</footer>
+
+<script>
+function setLang(lang) {
+  document.body.classList.toggle('english', lang === 'en');
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
